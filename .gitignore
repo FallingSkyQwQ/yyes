@@ -1,0 +1,10 @@
+build/
+out/
+cmake-build-*/
+CMakeUserPresets.json
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+.DS_Store
